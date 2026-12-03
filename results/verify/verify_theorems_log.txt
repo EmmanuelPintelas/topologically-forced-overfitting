@@ -1,0 +1,22 @@
+instances checked: 230
+max rel |L_exact - L_bruteforce| = 9.384e-16
+max rel |L_exact - L_cycle_formula| = 5.965e-11
+instances where L* > pairwise (cycle of length >= 3 is critical): 61
+violations of lower bounds (pairwise, L_coh): 0
+
+regular n-gon, identity labels
+n=  3  L*=   2.4184  predicted=   2.4184  pairwise=1.2092  L_coh=   2.4184
+n=  4  L*=   3.3322  predicted=   3.3322  pairwise=1.5708  L_coh=   3.3322
+n=  5  L*=   4.2758  predicted=   4.2758  pairwise=1.3213  L_coh=   4.2758
+n=  6  L*=   5.2360  predicted=   5.2360  pairwise=1.5708  L_coh=   5.2360
+n=  8  L*=   7.1832  predicted=   7.1832  pairwise=1.5708  L_coh=   7.1832
+n= 12  L*=  11.1267  predicted=  11.1267  pairwise=1.5708  L_coh=  11.1267
+n= 20  L*=  19.0784  predicted=  19.0784  pairwise=1.5708  L_coh=  19.0784
+n= 40  L*=  39.0401  predicted=  39.0401  pairwise=1.5708  L_coh=  39.0401
+n= 80  L*=  79.0203  predicted=  79.0203  pairwise=1.5708  L_coh=  79.0203
+all n = 3..80: max rel |L* - predicted| = 1.684e-14, max rel |L_coh - L*| = 2.608e-14
+all n = 3..80: max pairwise = 1.570796 (pi/2 = 1.570796); max |pairwise - pi/2| over even n = 2.220e-16
+
+real	0m50.866s
+user	0m0.000s
+sys	0m0.015s

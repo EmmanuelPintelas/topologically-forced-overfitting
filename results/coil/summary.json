@@ -1,0 +1,59 @@
+{
+ "n_topological": 19,
+ "ratio_median": 2.064748133417112,
+ "ratio_max": 4.787686654266905,
+ "min_lip_ratio": 1.1289367996453865,
+ "all_wild_odd": true,
+ "vec_wind1": 60,
+ "vec_zero": 60,
+ "n_vec": 60,
+ "err_scalar": 0.23664200548437886,
+ "err_vector": 0.032357117227477666,
+ "joint_wild": [
+  76,
+  24,
+  32
+ ],
+ "joint_all_odd": true,
+ "joint_min_per_obj": 1,
+ "joint_vec": [
+  [
+   20,
+   20
+  ],
+  [
+   20,
+   20
+  ],
+  [
+   20,
+   20
+  ]
+ ],
+ "joint_err": [
+  [
+   "scalar",
+   0.513
+  ],
+  [
+   "scalar",
+   0.24
+  ],
+  [
+   "scalar",
+   0.239
+  ],
+  [
+   "vector",
+   0.105
+  ],
+  [
+   "vector",
+   0.114
+  ],
+  [
+   "vector",
+   0.105
+  ]
+ ]
+}

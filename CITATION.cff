@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Topologically Forced Overfitting: Cohomological Obstructions to Lipschitz Interpolation (code and raw results)"
+type: software
+authors:
+  - family-names: Pintelas
+    given-names: Emmanuel
+    affiliation: "Department of Statistics and Insurance Science, University of Piraeus, Greece"
+repository-code: "https://github.com/EmmanuelPintelas/topologically-forced-overfitting"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Topologically Forced Overfitting: Cohomological Obstructions to Lipschitz Interpolation"
+  authors:
+    - family-names: Pintelas
+      given-names: Emmanuel
+  status: submitted
+  year: 2026

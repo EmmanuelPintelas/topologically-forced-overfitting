@@ -1,0 +1,6 @@
+{'head': 'scalar', 'seed': 0, 't': 50.31460618972778, 'train_max_err': 0.061354625221115455, 'test_mean_err': 0.51270264751376, 'wild_per_obj': [5, 7, 5, 1, 7, 11, 1, 1, 9, 7, 5, 1, 3, 1, 1, 1, 1, 1, 7, 1], 'n_wild_total': 76}
+{'head': 'scalar', 'seed': 1, 't': 50.2641806602478, 'train_max_err': 0.0302319994717255, 'test_mean_err': 0.23951563657635205, 'wild_per_obj': [1, 1, 1, 1, 1, 3, 1, 1, 1, 1, 1, 1, 1, 3, 1, 1, 1, 1, 1, 1], 'n_wild_total': 24}
+{'head': 'scalar', 'seed': 2, 't': 49.741498708724976, 'train_max_err': 0.02078687880125596, 'test_mean_err': 0.23946733888535152, 'wild_per_obj': [1, 3, 3, 1, 1, 5, 1, 1, 1, 1, 1, 1, 1, 3, 1, 1, 1, 1, 3, 1], 'n_wild_total': 32}
+{'head': 'vector', 'seed': 0, 't': 49.769115924835205, 'train_max_err': 0.025653513269968897, 'test_mean_err': 0.10514654871594521, 'n_obj_wind1': 20, 'n_obj_zero': 20}
+{'head': 'vector', 'seed': 1, 't': 49.586506366729736, 'train_max_err': 0.01694159375077131, 'test_mean_err': 0.11355078203057611, 'n_obj_wind1': 20, 'n_obj_zero': 20}
+{'head': 'vector', 'seed': 2, 't': 49.23936319351196, 'train_max_err': 0.02055482731705549, 'test_mean_err': 0.10475550175516861, 'n_obj_wind1': 20, 'n_obj_zero': 20}
